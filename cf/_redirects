@@ -1,6 +1,6 @@
 /netlify.toml /404 404
 /CLAUDE.md /404 404
-/cf/* /404 404
+# Ne jamais ajouter de regle avec * ici : Cloudflare limiterait les liens suivants a 100.
 /a/plomberie-vaudreuil /?nom=Plomberie%20Vaudreuil&metier=plombier&ville=Pincourt#essai 302
 /a/services-paysagers-mf /?nom=Services%20Paysagers%20MF&metier=paysagiste&ville=Saint-Pie#essai 302
 /a/royal-barber-shop /?nom=Royal%20Barber%20Shop&metier=coiffure&ville=Greenfield%20Park#essai 302
